@@ -1,0 +1,279 @@
+DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SMK Negeri 7 Batam - Sekolah Kejuruan Unggul</title>
+    <style>
+        /* Reset dan Base Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f4f4f4;
+        }
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+        ul {
+            list-style: none;
+        }
+
+        /* Header */
+        header {
+            background-color: #FFD700; /* Kuning dominan */
+            color: #333;
+            padding: 1rem 0;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+        }
+        .header-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 2rem;
+        }
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+        }
+        .logo img {
+            height: 50px;
+            margin-right: 10px;
+        }
+        nav ul {
+            display: flex;
+        }
+        nav li {
+            margin-left: 2rem;
+        }
+        nav a {
+            padding: 0.5rem 1rem;
+            border-radius: 5px;
+            transition: background 0.3s;
+        }
+        nav a:hover {
+            background-color: #FFA500; /* Kuning lebih gelap saat hover */
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(to right, #FFD700, #FFA500);
+            color: white;
+            text-align: center;
+            padding: 100px 2rem 50px;
+            margin-top: 80px; /* Offset untuk fixed header */
+        }
+        .hero h1 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+        .hero p {
+            font-size: 1.2rem;
+        }
+
+        /* Main Content */
+        .container {
+            max-width: 1200px;
+            margin: 2rem auto;
+            padding: 0 2rem;
+        }
+
+        /* Jurusan Section */
+        .jurusan {
+            background-color: #fff;
+            padding: 2rem;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            margin-bottom: 2rem;
+        }
+        .jurusan h2 {
+            text-align: center;
+            color: #FFD700;
+            margin-bottom: 2rem;
+            font-size: 2rem;
+        }
+        .jurusan-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+        }
+        .jurusan-card {
+            background-color: #FFD700; /* Background kuning untuk card jurusan */
+            padding: 1.5rem;
+            border-radius: 10px;
+            text-align: center;
+            transition: transform 0.3s, box-shadow 0.3s;
+            cursor: pointer;
+        }
+        .jurusan-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+        .jurusan-card h3 {
+            color: #333;
+            margin-bottom: 0.5rem;
+        }
+        .jurusan-card p {
+            color: #555;
+        }
+
+        /* Berita Section (Mirip situs asli) */
+        .berita {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+        .berita-card {
+            background: white;
+            padding: 1rem;
+            border-radius: 10px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        .berita-card h3 {
+            color: #FFD700;
+            margin-bottom: 0.5rem;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 2rem;
+            margin-top: 2rem;
+        }
+
+        /* Responsif */
+        @media (max-width: 768px) {
+            .header-container {
+                flex-direction: column;
+                padding: 1rem;
+            }
+            nav ul {
+                margin-top: 1rem;
+            }
+            nav li {
+                margin: 0 1rem;
+            }
+            .hero h1 {
+                font-size: 2rem;
+            }
+            .jurusan-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="header-container">
+            <div class="logo">
+                <img src="https://via.placeholder.com/50x50/FFD700/333?text=Logo" alt="Logo Sekolah"> <!-- Ganti dengan logo asli -->
+                SMK Negeri 7 Batam
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#home">Beranda</a></li>
+                    <li><a href="#profil">Profil</a></li>
+                    <li><a href="#jurusan">Jurusan</a></li>
+                    <li><a href="#berita">Berita</a></li>
+                    <li><a href="#kontak">Kontak</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <h1>Selamat Datang di SMK Negeri 7 Batam</h1>
+        <p>Sekolah Kejuruan Unggul dengan Jurusan Unggulan Berbasis Teknologi dan Kreativitas</p>
+    </section>
+
+    <!-- Main Container -->
+    <div class="container">
+        <!-- Jurusan Section -->
+        <section id="jurusan" class="jurusan">
+            <h2>Jurusan Unggulan</h2>
+            <div class="jurusan-grid">
+                <div class="jurusan-card" onclick="alert('Detail RPL: Rekayasa Perangkat Lunak - Fokus pengembangan software dan programming.')">
+                    <h3>RPL</h3>
+                    <p>Rekayasa Perangkat Lunak</p>
+                </div>
+                <div class="jurusan-card" onclick="alert('Detail MP: Multimedia dan Animasi - Fokus desain grafis dan animasi digital.')">
+                    <h3>MP</h3>
+                    <p>Menejemen perkantoran</p>
+                </div>
+                <div class="jurusan-card" onclick="alert('Detail TKJ: Teknik Komputer dan Jaringan - Fokus hardware, software, dan networking.')">
+                    <h3>TKJ</h3>
+                    <p>Teknik Komputer dan Jaringan</p>
+                </div>
+                <div class="jurusan-card" onclick="alert('Detail DKV: Desain Komunikasi Visual - Fokus desain grafis dan komunikasi visual.')">
+                    <h3>DKV</h3>
+                    <p>Desain Komunikasi Visual</p>
+                </div>
+                <div class="jurusan-card" onclick="alert('Detail TITL: Teknik Instalasi Tenaga Listrik - Fokus instalasi listrik dan energi terbarukan.')">
+                    <h3>TITL</h3>
+                    <p>Teknik Instalasi Tenaga Listrik</p>
+                </div>
+                <div class="jurusan-card" onclick="alert('Detail BR: Bisnis dan Pemasaran - Fokus manajemen bisnis dan marketing digital.')">
+                    <h3>BR</h3>
+                    <p>Bisnis dan Pemasaran</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Berita Section -->
+        <section id="berita" class="berita">
+            <div class="berita-card">
+                <h3>Berita Terbaru: Pekan Olahraga 2023</h3>
+                <p>Siswa SMK Negeri 7 Batam sukses meraih juara 1 dalam lomba voli antar sekolah.</p>
+            </div>
+            <div class="berita-card">
+                <h3>Workshop RPL: Belajar Python</h3>
+                <p>Kegiatan workshop programming untuk jurusan RPL pada bulan ini.</p>
+            </div>
+            <div class="berita-card">
+                <h3>Galeri DKV: Pameran Desain</h3>
+                <p>Pameran karya siswa DKV yang menakjubkan. Lihat galeri lengkap!</p>
+            </div>
+        </section>
+
+        <!-- Kontak Section -->
+        <section id="kontak">
+            <h2>Kontak Kami</h2>
+            <p>Alamat: Jl. Contoh No. 123, Kota Batam<br>Email: info@smkn7batam.sch.id<br>Telp: (0778) 1234567</p>
+        </section>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2023 SMK Negeri 7 Batam. Hak Cipta Dilindungi. Dibuat dengan ❤️ untuk Pendidikan.</p>
+    </footer>
+
+    <script>
+        // JavaScript sederhana untuk smooth scroll (opsional)
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
